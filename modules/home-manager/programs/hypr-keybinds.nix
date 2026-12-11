@@ -159,8 +159,8 @@ hl.bind("xf86MonBrightnessDown", hl.dsp.exec_cmd("noctalia msg brightness-down")
 hl.bind("xf86MonBrightnessUp", hl.dsp.exec_cmd("noctalia msg brightness-up"), { repeating = true })
 
 -- Mouse dragging
-hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { drag = true, desc = "move window" })
-hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { drag = true, desc = "resize window" })
+hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true, desc = "move window" })
+hl.bind(mainMod .. " + mouse:273", hl.dsp.window.resize(), { mouse = true, desc = "resize window" })
 
   '';
 }
